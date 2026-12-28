@@ -43,6 +43,6 @@ Gem::Specification.new do |s|
   s.add_development_dependency "benchmark"
   s.add_development_dependency "ostruct"
   s.add_development_dependency "tsort"
-  s.add_development_dependency "webmock", "~> 3.0"
+  s.add_development_dependency "webmock", "~> 6.0"
   s.required_ruby_version = ">= 3.0"
 end
