@@ -22,7 +22,7 @@ jobs:
     - name: Set up Ruby
       uses: ruby/setup-ruby@v1
       with:
-        ruby-version: "4.0"
+        ruby-version: "4.1"
         bundler-cache: true # Runs bundle install and caches installed gems
 
     - name: Verify tag matches gem version
